@@ -1,0 +1,5 @@
+{
+  "name": "SafeGuard AI",
+  "description": "Specialized fraud detection system for West Africa, analyzing text and audio transcripts for social engineering tactics and local scam contexts.",
+  "requestFramePermissions": []
+}
