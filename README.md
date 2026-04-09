@@ -1,20 +1,36 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+🛡️ SafeGuard AI: West Africa Security Protocol
+SafeGuard AI is an intelligent scam-detection prototype built for the 2026 Google West Africa Buildathon. It leverages the multimodal power of Gemini 1.5 Flash to protect users from the unique digital fraud landscape of West Africa.
 
-# Run and deploy your AI Studio app
+🌍 The Problem
+Digital literacy is growing rapidly across West Africa, but so is sophisticated fraud. Traditional filters often miss:
 
-This contains everything you need to run your app locally.
+Mobile Money (MoMo) Scams: "Wrong transaction" social engineering.
 
-View your app in AI Studio: https://ai.studio/apps/b93a82ad-d2bc-4b79-98c3-95d538922f95
+Linguistic Nuance: Scams written in West African Pidgin or localized English.
 
-## Run Locally
+Urgency Tactics: Fake "Family Emergency" or "Police Arrest" scripts.
 
-**Prerequisites:**  Node.js
+✨ Features
+Regional Context: Fine-tuned to recognize fraud patterns specific to Nigeria, Ghana, and neighboring countries.
 
+Multilingual Support: Seamlessly analyzes English and Pidgin.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Trust Scoring: Provides a risk score (0-10) and a clear "Verdict" to help users make split-second decisions.
+
+Actionable Advice: Gives users localized steps (e.g., "No bank in Nigeria will ask for your OTP on WhatsApp").
+
+🛠️ Tech Stack
+LLM: Google Gemini 1.5 Flash
+
+Platform: Google AI Studio
+
+Deployment: Google Cloud (Buildathon Credits)
+
+Frontend: Responsive Glassmorphism UI (CSS/HTML)
+
+🚀 How to Use
+Paste a suspicious SMS, WhatsApp message, or job offer into the analyzer.
+
+The AI performs a forensic linguistic analysis of the text.
+
+Receive an instant risk assessment and safety instructions.
